@@ -1,0 +1,92 @@
+/* Background */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* App wrapper */
+.app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Glass card */
+.card {
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 25px;
+  padding: 50px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Title */
+.title {
+  color: #94a3b8;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+/* Time display */
+.time {
+  font-size: 38px;
+  font-weight: bold;
+  color: #38bdf8;
+  margin-bottom: 30px;
+  text-shadow: 0 0 15px rgba(56,189,248,0.7);
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Base button */
+.btn {
+  flex: 1;
+  margin: 0 5px;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Start */
+.start {
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  color: white;
+}
+
+/* Stop */
+.stop {
+  background: linear-gradient(135deg, #ef4444, #f87171);
+  color: white;
+}
+
+/* Reset */
+.reset {
+  background: linear-gradient(135deg, #facc15, #fde047);
+  color: black;
+}
+
+/* Hover */
+.btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* Click effect */
+.btn:active {
+  transform: scale(0.95);
+}
